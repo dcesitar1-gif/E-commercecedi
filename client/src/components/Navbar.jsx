@@ -13,7 +13,7 @@ const Navbar = ({ onLogout }) => {
       alignItems: 'center',
       borderBottom: '1px solid #1e293b'
     }}>
-      <h2 style={{ color: '#38bdf8' }}>E-Commerce PRO</h2>
+      <h2 style={{ color: '#38bdf8' }}>E-Commercecedi</h2>
 
       <div style={{ display: 'flex', gap: '15px', alignItems: 'center' }}>
         <span>🛒 {cart.length}</span>
